@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background: linear-gradient(to right, #38ef7d, #11998e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.input-group input {
+  /* flex: 1; */
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  font-size: 14px;
+}
+
+.input-group button {
+  padding: 10px;
+  background-color: #6c63ff;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.todolist {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.todolist li {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  
+  align-items: center;
+  padding: 9px;
+  background: #f7f4f4;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  border-radius: 5px;
+  /* margin: 5px; */
+  margin-bottom: 8px;
+}
+
+.todolist span {
+  color: blue;
+  cursor: pointer;
+}
+
